@@ -23,6 +23,8 @@ Read `index.html` first. It holds the About Me profile, the profile links and or
 
 A new post needs both its HTML file and a listing row in `writings.html`, because nothing discovers or indexes posts automatically. `feed.xml` is an RSS feed of every post with its full text, used to import the posts into Substack. It is generated, not hand-written: after adding or editing a post, run `python3 tools/build_feed.py .` from the repo root and commit the new `feed.xml`. Relative paths in a post point one directory up to shared assets. A new paper or project is one new table row at the top of its page, copied from the row below it.
 
+`favicon.ico` provides the browser tab icon at the site root in three sizes. Post covers live in `images/` and can appear above the article, beside its Writings listing, and in social previews. The RSS generator picks up the article's cover and gives it an absolute URL.
+
 The site is public, so its copy holds only facts the owner has made public, and it links only public pages and public repos. `CLAUDE.md` lists what must never go on the site.
 
 The output is the rendered website. Broken paths produce missing images or missing pages, and there is no error handler. Pushing to the `main` branch publishes the site through GitHub Pages. There are no code functions to annotate. To understand a change, follow one homepage link to a listing, then a post, then its stylesheet and image references.

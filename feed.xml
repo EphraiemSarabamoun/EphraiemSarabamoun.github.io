@@ -14,7 +14,8 @@
       <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Ephraiem Sarabamoun</dc:creator>
       <description>In my previous posts, I discussed and attempted to define AI loyalty as a distinct trait of AI agents and explored its relationship to other existing fields of AI safety.</description>
-      <content:encoded><![CDATA[<h3>Overview</h3>
+      <content:encoded><![CDATA[<img src="https://www.scipolitic.com/images/blog23img1.jpg" alt="A researcher and a quadruped robot look over a plan with two branching paths." class="blog-image" width="1536" height="1024">
+<h3>Overview</h3>
                 <p>In my <a href="https://www.lesswrong.com/w/ai-loyalty" rel="noreferrer">previous posts</a>, I discussed and attempted to define AI loyalty as a distinct trait of AI agents and explored its relationship to other existing fields of AI safety. In this post, I aim to expand on that discussion and outline a proposed research road map toward AI alignment through the development of loyal AIs.</p>
                 <p>At the outset, it is important be recognize that research into AI loyalty is inherently dual use and therefore must be pursued responsibly. With that in mind, I propose dividing this research agenda into a primary and a secondary line of investigation. The primary research direction would focus on investigating whether loyalty in AI agents is effective in counteracting loss of control risks. This would require work on developing methods to measure and strengthen AI loyalty, as well as, experiments to evaluate whether increasing the loyalty of AI agents reduces loss of control risks. The secondary research direction would experiment with strategies and governance structures that would reduce the concentration of power risks inherent in building loyal AIs.</p>
                 <h3>Primary Track</h3>

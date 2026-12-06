@@ -29,7 +29,7 @@ Site copy is public. Use only facts Ephraiem has made public. Never add private 
 ## Adding a New Blog Post
 
 1. Create `posts/blog[N+1].html` following the existing post template structure:
-   - In `<head>`, the tab-icon line every page carries: `<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">`
+   - In `<head>`, the tab-icon line every page carries: `<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">`
    - `div.blog-container` wrapper
    - Back link to `../writings.html`
    - `h1.blog-title`, `p.blog-meta` (date + author), optional `img.blog-image`, `div.blog-content`
